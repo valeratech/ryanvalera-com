@@ -429,9 +429,9 @@ body::before {
 .card-visual--aws {
     background-image: url('../../assets/images/aws-reliability-layer-background.webp?v=1.4.0');
 }
-/* File Triage Orchestration API card artwork */
+/* Python Engineering card artwork (class name kept, see projects.html) */
 .card-visual--fastapi {
-    background-image: url('../../assets/images/file-triage-orchestration-api-background.webp?v=1.4.0');
+    background-image: url('../../assets/images/python-engineering-background.webp?v=1.0.0');
     background-position: center;
 }
 /* Microsoft Sentinel & Defender XDR card artwork */

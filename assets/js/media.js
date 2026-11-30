@@ -69,13 +69,7 @@ The reviewer lineup is intentionally modular. Gemini 3.1 Pro is already being co
 When he's not refereeing AI model disagreements, Ryan is usually building security laboratories, engineering cloud infrastructure, documenting platform architectures, or explaining why the configuration is almost always the real culprit.`;
 
 
-    const FILETRIAGE_AUTHOR_INTRO = `You caught this one mid-build. The repository is being bootstrapped right now, and the engineering documentation will land alongside the first working endpoints.
-    
-Here's what's taking shape: a metadata-only file triage and orchestration API. Files are submitted, fingerprinted through a streaming SHA-256 intake (large uploads never get buffered whole in memory), and deduplicated by hash with submission counts tracked per sample. Analyses walk a strictly enforced state machine — Queued to Running to Complete or Failed, with every illegal transition rejected — behind a 202-and-poll lifecycle, and verdicts stay locked behind a 409 until the analysis actually finishes. FastAPI, SQLAlchemy 2.x, Pydantic v2, SQLite, and a pytest suite that tests the state machine as a pure function, no HTTP required.
-
-The design goal is simple: prove the orchestration patterns that real triage pipelines rely on — idempotent intake, dedupe, lifecycle state, and gated results — in a codebase small enough to read in one sitting. No payloads are stored, which means the most dangerous thing in this repository is my commit message grammar.
-
-Check back soon; the architecture document and the first case studies are next in the queue.`;
+    const PYTHON_AUTHOR_INTRO = `This is my Python engineering space. The first project is still on the whiteboard, so there's nothing to preview yet and no repository to link. It will hold general Python projects, starting with the email and infrastructure work I spend most of my time on. When the first project ships, its repository, documentation and preview land here. Check back soon.`;
 
     const CYBER_AUTHOR_INTRO = `Every incident tells a story. The investigator's job is to make sure the evidence tells the same one.
 
@@ -177,10 +171,10 @@ The envelope on this card is concept art: a synthetic SMTP session and abbreviat
             authorIntro: AWS_AUTHOR_INTRO
         },
         fastapi: {
-            title: 'FILE TRIAGE ORCHESTRATION API',
-            githubUrl: 'https://github.com/valeratech',
-            githubLabel: 'VIEW GITHUB PROFILE',
-            authorIntro: FILETRIAGE_AUTHOR_INTRO
+            title: 'PYTHON ENGINEERING',
+            githubUrl: null,
+            githubLabel: 'GITHUB HUB (COMING SOON)',
+            authorIntro: PYTHON_AUTHOR_INTRO
         },
         aivp: {
             title: 'AI ENGINEERING VALIDATION PLATFORM',
@@ -3371,7 +3365,20 @@ The envelope on this card is concept art: a synthetic SMTP session and abbreviat
 
         const authorIntroText = project.authorIntro || AUTHOR_INTRO_PLACEHOLDER;
 
-        if (githubLink) githubLink.href = project.githubUrl;
+        if (githubLink) {
+            if (project.githubUrl) {
+                githubLink.href = project.githubUrl;
+            } else {
+                // No repository or hub to link yet: the button takes the
+                // disabled form the case-study button already has and is
+                // no longer a link (no href: no focus stop, no click).
+                githubLink.removeAttribute('href');
+                githubLink.removeAttribute('target');
+                githubLink.removeAttribute('rel');
+                githubLink.classList.add('media-link-btn--disabled');
+                githubLink.setAttribute('aria-disabled', 'true');
+            }
+        }
         if (githubLabelEl) githubLabelEl.textContent = project.githubLabel;
         if (previewTitleEl) previewTitleEl.textContent = project.title;
 
@@ -3413,8 +3420,8 @@ The envelope on this card is concept art: a synthetic SMTP session and abbreviat
         // Production application code must not consume this global.
         // Requires BOTH a local/file environment AND ?controllerTest=1, so
         // an ordinary local session has no global and production never does
-        // even if someone appends the flag. Exposing null for File Triage
-        // under the flag is itself the "no controller" assertion.
+        // even if someone appends the flag. Exposing null for a project
+        // with no preview runtime is itself the "no controller" assertion.
         exposeMediaControllerForTests(previewController);
         installSliceD(previewController, previewBodyEl);
 

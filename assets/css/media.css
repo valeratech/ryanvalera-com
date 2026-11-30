@@ -95,7 +95,7 @@ body::before {
     color: var(--text-primary);
     text-shadow: 0 0 24px rgba(45,212,236,0.12);
     /* Guard: project titles are data, not fixed copy. A single token wider than
-       the column (INFRASTRUCTURE, INVESTIGATIONS, ORCHESTRATION) otherwise pushes
+       the column (INFRASTRUCTURE, INVESTIGATIONS, AUTHENTICATION) otherwise pushes
        the whole document into horizontal scroll. */
     overflow-wrap: break-word;
 }

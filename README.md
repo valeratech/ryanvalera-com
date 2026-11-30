@@ -88,7 +88,7 @@ ryanvalera-com/
 │       ├── linux-infrastructure-background.webp              ← Linux Infrastructure card artwork
 │       ├── penetration-testing-background.webp               ← Penetration Testing card artwork
 │       ├── ai-engineering-validation-platform-background.webp ← AIVP card artwork
-│       ├── file-triage-orchestration-api-background.webp     ← File Triage API card artwork
+│       ├── python-engineering-background.webp                ← Python Engineering card artwork
 │       ├── aws-reliability-layer-background.webp             ← AWS project card artwork
 │       ├── healthcare-it-security-background.webp            ← Healthcare IT & Security card artwork
 │       ├── email-authentication-security-background.webp     ← Email Authentication & Security card artwork
@@ -156,7 +156,7 @@ The Engineering Portal presents ten active projects plus two reserved slots, lai
 | 04 | Cybersecurity Investigations | DFIR / blue-team | Splunk, Elastic, Zui, Zeek, Suricata, Wireshark, Volatility, Eric Zimmerman's tools | [cybersecurity-investigations-portfolio](https://github.com/valeratech/cybersecurity-investigations-portfolio) |
 | 05 | Microsoft Sentinel & Defender XDR | Security operations | Defender for Endpoint, Defender XDR, Sentinel, Log Analytics, KQL | [defender-sentinel-soc-lab](https://github.com/valeratech/defender-sentinel-soc-lab) |
 | 06 | Penetration Testing | Offensive security | Reconnaissance, enumeration, exploitation, privilege escalation, MITRE ATT&CK | [penetration-testing-portfolio](https://github.com/valeratech/penetration-testing-portfolio) |
-| 07 | File Triage Orchestration API | Backend / orchestration | FastAPI, SQLAlchemy 2.x, Pydantic v2, SQLite, pytest | github.com/valeratech |
+| 07 | Python Engineering | Python engineering | Python; first project not yet chosen | hub not yet created |
 | 08 | AI Engineering Validation Platform | AI tooling | Gradio, Claude Haiku 4.5 (builder), GPT-4.1 mini (reviewer) | github.com/valeratech |
 | 09 | AWS Reliability Layer | Cloud reliability | AWS Lambda, EventBridge, CloudWatch, SNS, S3, Budgets | github.com/valeratech |
 | 10 | Healthcare IT & Security | Healthcare IT and security (hub) | Orthanc PACS, DICOM, PostgreSQL, VMware lab; Mirth Connect and HL7 planned | [healthcare-imaging-lab](https://github.com/valeratech/healthcare-imaging-lab) |

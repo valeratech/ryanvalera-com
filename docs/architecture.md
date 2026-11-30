@@ -168,7 +168,7 @@ Current runtime coverage:
 | AI Engineering Validation Platform | `aivp` | 3 | 5200ms |
 | AWS Reliability Layer | `aws` | 3 | 5200ms |
 | Healthcare IT & Security | `healthcare` | 4 | 5200ms |
-| File Triage Orchestration API | `fastapi` | — | static preview |
+| Python Engineering | `fastapi` | — | pending preview |
 | Email Authentication & Security | `email` | — | pending preview |
 
 `linux` has no preview runtime: its page shows the pending preview

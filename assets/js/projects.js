@@ -425,11 +425,11 @@
             hideAwsCTA();
         });
     }
-    /* ── FastAPI card hover ───────────────────────── */
+    /* ── Python Engineering card hover ────────────── */
     const fastapiCard    = document.getElementById('card-fastapi');
     const fastapiDescEl  = document.getElementById('fastapi-desc');
     const fastapiBtnEl   = document.getElementById('fastapi-btn');
-    const FASTAPI_DESC_TEXT = 'Metadata-only file triage and orchestration API: streaming SHA-256 intake with dedupe, an enforced Queued → Running → Complete | Failed analysis state machine, 202-and-poll lifecycle endpoints, and verdict gating. FastAPI, SQLAlchemy 2.x, Pydantic v2, SQLite, pytest.';
+    const FASTAPI_DESC_TEXT = 'Python engineering space for email, infrastructure and other engineering projects, currently being put through the brainstorming pipeline.';
     reserveDescription(fastapiDescEl, FASTAPI_DESC_TEXT);
     let fastapiDescTimer  = null;
     let fastapiHoverDelay = null;
