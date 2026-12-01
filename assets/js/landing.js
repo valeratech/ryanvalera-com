@@ -83,9 +83,9 @@
   var RATE_TAG  = 3;
   var RATE_CTA  = 10;
 
-  var ROLE_01_FULL  = 'Security Operations & ';
-  var ROLE_01_SHORT = 'Security Ops & ';
-  var ROLE_01_ARIA  = 'Security Operations & Infrastructure';
+  var ROLE_01_FULL  = 'Email Authentication & ';
+  var ROLE_01_SHORT = 'Email Auth & ';
+  var ROLE_01_ARIA  = 'Email Authentication & Infrastructure';
   var ROLE_02_TEXT  = 'Engineering Platform';
   var ROLE_01_MQ    = '(max-width: 900px)';
 

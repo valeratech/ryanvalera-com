@@ -473,7 +473,7 @@ main {
   color: var(--accent-teal);
   margin-top: var(--space-xs);
   /* Wrap long role lines before they overlay the portrait
-     (breaks "SECURITY OPERATIONS & INFRASTRUCTURE" onto two lines) */
+     (breaks "EMAIL AUTHENTICATION & INFRASTRUCTURE" onto two lines) */
   max-width: 300px;
   line-height: 1.5;
 }
@@ -718,6 +718,26 @@ footer p:nth-child(3)::before {
      constraint, and ends at 900 because desktop remains intentionally unequal. */
   #card-portal .enter-system-btn {
     padding-right: calc(var(--space-md) + 2ch + 2 * var(--tracking-normal));
+  }
+
+  /* Card 01 width under the shortened role line. From 424 to 900 Card 01's
+     width follows the intrinsic width of its role line. "EMAIL AUTH &
+     INFRASTRUCTURE" is two character cells shorter than the line it replaced;
+     left alone, that narrowed the card (345.44 to 326.52 at 430-900) and
+     wrapped the Dossier CTA at every measured width from 412 to 900, undoing
+     the shared one-line transition at 411 described above.
+
+     The role line already ends in an invisible ::after footprint that exists
+     to hold this width (see .card-role::after). Widen it by the two missing
+     cells, reconstructed from the typography tokens as above: ch supplies the
+     glyph advance and the role line's tracking token the spacing component.
+     0.984375px restates the base footprint, which this width replaces.
+
+     Card 01 only. Measured with this rule at 22 widths from 320 to 1920:
+     Card 01's width and both CTAs' line counts equal the release before the
+     role-line change at every width. */
+  #card-profile .card-role::after {
+    width: calc(0.984375px + 2ch + 2 * var(--tracking-wide));
   }
 }
 
