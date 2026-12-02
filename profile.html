@@ -118,8 +118,8 @@
   <header id="dossier-header">
     <div id="header-text">
       <h1 id="profile-name">Ryan Valera</h1>
-      <p id="role-title"><span class="stream-item">Security Operations &amp;</span> <span class="stream-item">Infrastructure Engineer</span></p>
-      <p id="role-tags"><span class="stream-item">// Threat Detection</span> <span class="stream-item">// Email Security</span> <span class="stream-item">// Linux Infrastructure</span> <span class="stream-item">// Cloudflare &amp; DNS</span></p>
+      <p id="role-title"><span class="stream-item">Email Authentication &amp;</span> <span class="stream-item">Infrastructure Engineer</span></p>
+      <p id="role-tags"><span class="stream-item">// SPF, DKIM, DMARC &amp; MTA-STS</span> <span class="stream-item">// Linux Administration</span> <span class="stream-item">// Infrastructure Automation</span> <span class="stream-item">// Edge Protection &amp; Performance</span></p>
     </div>
     <div id="system-status">
       <span class="status-dot"></span>
@@ -139,8 +139,8 @@
             <h2>Profile</h2>
           </header>
           <div class="panel-body">
-            <p>Security Operations engineer built upon a production infrastructure foundation, where Linux platforms, DNS trust, email authentication, and edge security evolved into modern threat detection and defensive engineering. Investigations follow an evidence-driven methodology that correlates endpoint, network, and log telemetry to reconstruct attacker activity, validate findings, and map behavior to the MITRE ATT&amp;CK framework.</p>
-            <p>That foundation was forged operating enterprise hosting infrastructure spanning 500+ domains, 40+ Linux servers, and high-trust production environments. Verification is treated as part of implementation, with failover, recovery, and operational changes validated before production reliance, while automation transforms repetitive administration into repeatable engineering workflows. Much of that work was customer-facing: cases owned from first triage to root cause, escalations from Tier 1, and quarterly reviews with clients.</p>
+            <p>Email authentication engineer built upon a production infrastructure foundation, where mail and Linux platforms, DNS trust, automation, and edge security evolved into domain protection and defensive engineering. DMARC reporting drives the work: sending sources are identified and brought into alignment, sending compliance and delivery climb together, and domains advance to enforcement while legitimate mail runs clean through the pipeline. Investigations follow the same evidence-driven methodology, correlating mail, authentication, and log telemetry to trace spoofing and abuse to their source.</p>
+            <p>That foundation was forged operating enterprise hosting infrastructure spanning shared and dedicated servers, authoritative DNS and DNSSEC, and high-trust banking and insurance environments. Verification is treated as part of implementation, with failover, recovery, and operational changes validated before production reliance, while automation transforms repetitive administration into repeatable engineering workflows. Much of that work was customer-facing: cases owned from first triage to root cause, escalations from Tier 1, and quarterly reviews with clients.</p>
             <p>New technologies are approached with the same disciplined engineering methodology applied to production systems. Laboratory environments are built, instrumented, and documented until architectural behavior is understood from evidence. Whether building security laboratories, cloud infrastructure, or enterprise application platforms, every project begins with understanding the architecture, validating assumptions through evidence, and designing systems that are reliable, repeatable, and built to be maintained.</p>
           </div>
         </section>
@@ -152,31 +152,79 @@
           <div class="skills-grid">
 
             <article class="skill-category">
+              <h3>Email Authentication &amp; DNS</h3>
+              <ul>
+                <li>SPF, DKIM, DMARC (p=reject)</li>
+                <li>DMARC Reporting &amp; Sender Classification</li>
+                <li>MTA-STS, CAA, Certificate Transparency</li>
+                <li>Authoritative DNS, DNSSEC</li>
+                <li>Red Sift OnDMARC</li>
+                <li>SMTP, Header &amp; Phishing Analysis</li>
+              </ul>
+            </article>
+
+            <article class="skill-category">
+              <h3>Systems &amp; Infrastructure</h3>
+              <ul>
+                <li>Linux (Ubuntu, AlmaLinux, CloudLinux)</li>
+                <li>Plesk Obsidian, CageFS, LVE</li>
+                <li>Windows, Active Directory</li>
+                <li>TCP/IP, VLANs, Cisco Layer 2</li>
+                <li>Apache, Nginx, MariaDB</li>
+                <li>Proxmox VE, Imunify360, Fail2Ban</li>
+              </ul>
+            </article>
+
+            <article class="skill-category">
+              <h3>Automation &amp; Scripting</h3>
+              <ul>
+                <li>Python, Bash, PowerShell</li>
+                <li>Ansible (Role-Based IaC), Puppet</li>
+                <li>REST API Integration</li>
+                <li>n8n, LLM-Assisted Operations</li>
+                <li>Google Apps Script, SQL</li>
+                <li>Git (GitHub, GitLab)</li>
+              </ul>
+            </article>
+
+            <article class="skill-category">
+              <h3>Mail Platforms &amp; Delivery</h3>
+              <ul>
+                <li>Postfix, Dovecot, IMAP</li>
+                <li>MailChannels Outbound Relay</li>
+                <li>Google Workspace Administration</li>
+                <li>Plesk Mail &amp; Mail Routing</li>
+                <li>Mail Delivery &amp; Queue Troubleshooting</li>
+                <li>Outbound Abuse &amp; Sending Reputation</li>
+              </ul>
+            </article>
+
+            <article class="skill-category" id="skill-placeholder">
+              <h3>Cloud &amp; Edge Infrastructure</h3>
+              <ul>
+                <li>Cloudflare Edge Platform (WAF, Bot Mitigation)</li>
+                <li>Load Balancing &amp; Origin Failover</li>
+                <li>TLS Posture (Full (Strict), TLS 1.3, HSTS)</li>
+                <li>Rate Limiting &amp; Under Attack Mode</li>
+                <li>IAM &amp; Least-Privilege Design</li>
+                <li>Backup &amp; Disaster Recovery</li>
+              </ul>
+            </article>
+
+            <article class="skill-category">
               <h3>Security Operations &amp; Monitoring</h3>
               <ul>
                 <li>Threat Detection &amp; Alert Triage</li>
                 <li>Incident Response</li>
                 <li>Log Analysis &amp; Event Correlation</li>
-                <li>Detection Logic Development</li>
+                <li>Detection Logic Development (Lab)</li>
                 <li>Network Traffic Analysis</li>
                 <li>Threat Intelligence &amp; IOC Enrichment</li>
               </ul>
             </article>
 
             <article class="skill-category">
-              <h3>SIEM, EDR &amp; Network Monitoring</h3>
-              <ul>
-                <li>Splunk (SPL)</li>
-                <li>Elastic Stack (KQL)</li>
-                <li>Microsoft Sentinel (KQL)</li>
-                <li>Wireshark, tcpdump</li>
-                <li>Zeek, Suricata</li>
-                <li>Microsoft Defender for Endpoint (EDR Lab)</li>
-              </ul>
-            </article>
-
-            <article class="skill-category">
-              <h3>Digital Forensics &amp; Incident Response</h3>
+              <h3>Digital Forensics &amp; Incident Response (Lab)</h3>
               <ul>
                 <li>Disk &amp; Memory Forensics</li>
                 <li>Timeline Reconstruction</li>
@@ -200,62 +248,14 @@
             </article>
 
             <article class="skill-category">
-              <h3>Email &amp; DNS Security</h3>
+              <h3>SIEM, EDR &amp; Network Monitoring (Lab)</h3>
               <ul>
-                <li>Authoritative DNS, DNSSEC</li>
-                <li>SPF, DKIM, DMARC (p=reject)</li>
-                <li>Red Sift OnDMARC</li>
-                <li>SMTP, Header Analysis</li>
-                <li>Phishing Analysis</li>
-                <li>MTA-STS, CAA, Certificate Transparency</li>
-              </ul>
-            </article>
-
-            <article class="skill-category">
-              <h3>Systems &amp; Infrastructure</h3>
-              <ul>
-                <li>Linux (Ubuntu, AlmaLinux, CloudLinux)</li>
-                <li>Plesk Obsidian, CageFS, LVE</li>
-                <li>Windows, Active Directory</li>
-                <li>TCP/IP, VLANs, Cisco Layer 2</li>
-                <li>Apache, Nginx, Postfix, Dovecot, MariaDB</li>
-                <li>Proxmox VE, Imunify360, Fail2Ban</li>
-              </ul>
-            </article>
-
-            <article class="skill-category" id="skill-placeholder">
-              <h3>Cloud &amp; Edge Infrastructure</h3>
-              <ul>
-                <li>Cloudflare Edge Platform (WAF, Bot Mitigation)</li>
-                <li>Load Balancing &amp; Origin Failover</li>
-                <li>TLS Posture (Full (Strict), TLS 1.3, HSTS)</li>
-                <li>Rate Limiting &amp; Under Attack Mode</li>
-                <li>IAM &amp; Least-Privilege Design</li>
-                <li>Backup &amp; Disaster Recovery</li>
-              </ul>
-            </article>
-
-            <article class="skill-category">
-              <h3>Automation &amp; Scripting</h3>
-              <ul>
-                <li>Python, Bash, PowerShell</li>
-                <li>Ansible (Role-Based IaC), Puppet</li>
-                <li>REST API Integration</li>
-                <li>n8n, LLM-Assisted Operations</li>
-                <li>Google Apps Script, SQL</li>
-                <li>Git (GitHub, GitLab)</li>
-              </ul>
-            </article>
-
-            <article class="skill-category">
-              <h3>Healthcare IT Security (Lab)</h3>
-              <ul>
-                <li>Orthanc PACS Administration</li>
-                <li>PACS Authentication</li>
-                <li>Isolated DICOM/PACS Networking</li>
-                <li>DICOM Peer Connectivity</li>
-                <li>PostgreSQL-Backed PACS</li>
-                <li>HIPAA Technical Safeguards (Study)</li>
+                <li>Splunk (SPL)</li>
+                <li>Elastic Stack (KQL)</li>
+                <li>Microsoft Sentinel (KQL)</li>
+                <li>Wireshark, tcpdump</li>
+                <li>Zeek, Suricata</li>
+                <li>Microsoft Defender for Endpoint</li>
               </ul>
             </article>
 
@@ -279,7 +279,7 @@
           <div id="portrait-wrap">
             <img
                     src="assets/images/ryan-valera-profile.webp?v=1.4.0"
-                    alt="Ryan Valera — Infrastructure Engineer, full body portrait"
+                    alt="Ryan Valera — Email Authentication &amp; Infrastructure Engineer, full body portrait"
                     id="profile-photo"
                     width="838"
                     height="1877"
@@ -299,18 +299,18 @@
           <h2>Professional Metrics</h2>
         </header>
         <ul class="metrics-list">
-          <li><span class="metric-label">Security Events/Day</span><span class="metric-value">500+</span></li>
-          <li><span class="metric-label">Servers Hardened</span><span class="metric-value">40+</span></li>
+          <li><span class="metric-label">DMARC Sending Compliance</span><span class="metric-value">96–99%</span></li>
+          <li><span class="metric-label">Engagement-to-Compliance</span><span class="metric-value">~30–60d</span></li>
+          <li><span class="metric-label">Client Portfolios Audited/Qtr</span><span class="metric-value">12+</span></li>
           <li><span class="metric-label">Domains Managed</span><span class="metric-value">500+</span></li>
-          <li><span class="metric-label">DMARC Compliance</span><span class="metric-value">96–99%</span></li>
+          <li><span class="metric-label">Client Organizations</span><span class="metric-value">50+</span></li>
+          <li><span class="metric-label">Cloudflare Client Zones</span><span class="metric-value">50+</span></li>
+          <li><span class="metric-label">Linux Servers Operated</span><span class="metric-value">40+</span></li>
+          <li><span class="metric-label">Migrations Completed</span><span class="metric-value">100+</span></li>
+          <li><span class="metric-label">Security Events/Day</span><span class="metric-value">500+</span></li>
+          <li><span class="metric-label">Incidents/Day</span><span class="metric-value">3–5</span></li>
           <li><span class="metric-label">Routine Incident Close</span><span class="metric-value">&lt;30min</span></li>
           <li><span class="metric-label">Investigation Close</span><span class="metric-value">1–2hrs</span></li>
-          <li><span class="metric-label">Incidents/Day</span><span class="metric-value">3–5</span></li>
-          <li><span class="metric-label">Migrations Completed</span><span class="metric-value">100+</span></li>
-          <li><span class="metric-label">Client Organizations</span><span class="metric-value">50+</span></li>
-          <li><span class="metric-label">Audit-to-Compliance</span><span class="metric-value">~30–60d</span></li>
-          <li><span class="metric-label">Client Portfolios Audited/Qtr</span><span class="metric-value">12+</span></li>
-          <li><span class="metric-label">Years of Security Monitoring</span><span class="metric-value">3.5</span></li>
           <li><span class="metric-label">Windows Endpoints</span><span class="metric-value">350+</span></li>
         </ul>
       </section>
@@ -320,15 +320,14 @@
           <h2>Certifications</h2>
         </header>
         <ul class="cert-list">
-          <li>Security Blue Team BTL1</li>
-          <li>CompTIA CySA+ (Cybersecurity Analyst)</li>
-          <li>CompTIA Security+</li>
-          <li>CompTIA Security Analytics Professional (CSAP)</li>
-          <li>Cloudflare Accredited Services Architect</li>
-          <li>Cloudflare Accredited Configuration Engineer</li>
           <li>Red Sift Elite Sifter &mdash; Implementation Expert (DMARC)</li>
           <li>Red Sift Elite Sifter &mdash; Solutions Expert (Email Security)</li>
-          <li>Microsoft SC-200 &mdash; In Progress</li>
+          <li>Cloudflare Accredited Services Architect</li>
+          <li>Cloudflare Accredited Configuration Engineer</li>
+          <li>CompTIA Security+</li>
+          <li>CompTIA CySA+ (Cybersecurity Analyst)</li>
+          <li>CompTIA Security Analytics Professional (CSAP)</li>
+          <li>Security Blue Team BTL1</li>
         </ul>
         <a href="https://www.credly.com/users/ryan-valera" target="_blank" rel="noopener" class="panel-link">View All Certifications</a>
       </section>
