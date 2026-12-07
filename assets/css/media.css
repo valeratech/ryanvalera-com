@@ -1944,63 +1944,6 @@ body::before {
 }
 
 /* ═══════════════════════════════════════════════════════
-   AI Engineering Validation Platform (IT Forge) — placeholder
-   Gradio-inspired UI (Slides 1-3). No live screenshot exists yet
-   (pre-repo, local desktop app) — reuses the shared engine shell
-   verbatim; everything below is "aiv-" prefixed, matching the
-   "cf-"/"or-"/"aws-" per-project convention.
-═══════════════════════════════════════════════════════ */
-
-.aiv-artboard {
-    position: absolute; inset: 0 0 56px; background: #faf9fb; color: #1f2430;
-    font-family: "Segoe UI", Arial, sans-serif; overflow: hidden;
-}
-.aiv-topbar {
-    height: 46px; background: #fff; border-bottom: 1px solid #e5e1ea;
-    display: flex; align-items: baseline; gap: 12px; padding: 0 18px;
-}
-.aiv-brand { font-weight: 800; font-size: 16px; color: #6b21a8; letter-spacing: .02em; }
-.aiv-tagline { font-size: 12px; color: #7c7a85; }
-.aiv-tabs { height: 40px; display: flex; align-items: center; gap: 8px; padding: 0 16px; background: #fff; border-bottom: 1px solid #e5e1ea; }
-.aiv-tab { padding: 7px 16px; border-radius: 999px; font-size: 12px; font-weight: 600; color: #7c7a85; }
-.aiv-tab.aiv-active { background: linear-gradient(135deg,#f97316,#a855f7); color: #fff; }
-.aiv-body { padding: 16px 18px; overflow: hidden; }
-.aiv-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 12px; }
-.aiv-field { display: flex; flex-direction: column; gap: 6px; }
-.aiv-field.aiv-narrow { max-width: 160px; }
-.aiv-field label { font-size: 11px; font-weight: 700; color: #4b4856; }
-.aiv-select, .aiv-textarea {
-    border: 1px solid #e0dce6; background: #fff; border-radius: 8px; padding: 9px 12px;
-    font-size: 12px; color: #2b2733; box-shadow: inset 0 1px 2px rgba(0,0,0,.03);
-}
-.aiv-textarea { min-height: 54px; line-height: 1.45; color: #514f5a; }
-.aiv-btn-row { display: flex; gap: 10px; margin-top: 6px; }
-.aiv-btn { border-radius: 8px; padding: 10px 16px; font-size: 12px; font-weight: 700; text-align: center; }
-.aiv-btn.aiv-ghost { border: 1px solid #e0dce6; background: #fff; color: #4b4856; }
-.aiv-btn.aiv-primary { background: linear-gradient(135deg,#f97316,#a855f7); color: #fff; }
-.aiv-round-card { border: 1px solid #e5e1ea; background: #fff; border-radius: 8px; padding: 11px 14px; margin-bottom: 10px; }
-.aiv-round-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; font-size: 13px; }
-.aiv-verdict { border-radius: 999px; padding: 3px 10px; font-size: 10px; font-weight: 800; letter-spacing: .04em; }
-.aiv-verdict.aiv-revise { background: #fee2e2; color: #b91c1c; }
-.aiv-verdict.aiv-pending { background: #fef3c7; color: #92400e; }
-.aiv-verdict.aiv-approve { background: #dcfce7; color: #15803d; }
-.aiv-json-row { display: grid; grid-template-columns: 130px 1fr; gap: 8px; font-family: "Share Tech Mono", "Courier New", monospace; font-size: 11px; padding: 3px 0; }
-.aiv-key { color: #7c3aed; }
-.aiv-val { color: #2b2733; }
-.aiv-gate-note { font-size: 11px; color: #6b6875; line-height: 1.5; margin-top: 4px; }
-.aiv-gate-note strong { color: #2b2733; }
-.aiv-lock-banner { display: flex; align-items: center; gap: 10px; background: #f5f3f7; border: 1px solid #e5e1ea; border-radius: 8px; padding: 10px 14px; font-size: 12px; color: #2b2733; margin-bottom: 12px; }
-.aiv-final-card { border: 1px solid #e5e1ea; background: #fff; border-radius: 8px; padding: 12px 14px; font-size: 12px; line-height: 1.5; color: #4b4856; margin-bottom: 12px; }
-.aiv-cost-note { font-size: 11px; color: #7c7a85; margin-top: 4px; }
-
-@media (max-width: 760px) {
-    :where(.cf-preview-engine:not([data-artboard-mode="logical"])) .aiv-row { grid-template-columns: 1fr; }
-    :where(.cf-preview-engine:not([data-artboard-mode="logical"])) .aiv-btn-row { flex-direction: column; }
-    :where(.cf-preview-engine:not([data-artboard-mode="logical"])) .aiv-tabs { gap: 4px; padding: 0 8px; }
-    :where(.cf-preview-engine:not([data-artboard-mode="logical"])) .aiv-tab { padding: 6px 10px; font-size: 11px; }
-}
-
-/* ═══════════════════════════════════════════════════════
    System Status container — ported from profile dossier
    Renders "SYSTEM STATUS / OPERATIONAL" with the same
    label-stream → dot/value fade → border-draw sequence.

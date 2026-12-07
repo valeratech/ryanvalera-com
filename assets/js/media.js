@@ -56,17 +56,7 @@ One of the primary design goals from the beginning was keeping operational costs
 
 Like the rest of my projects, this environment will continue to evolve as additional automation, monitoring scenarios, and operational workflows are added. Every decision, runbook, and architectural change will be documented along the way because good engineering is only half the job. Being able to explain, reproduce, and improve it is the other half.`;
 
-    const AIVP_AUTHOR_INTRO = `Looks like you beat me to the first commit. I'm still bootstrapping this repository and putting the architecture through its paces. Documentation, screenshots, and configuration notes will start appearing as the project comes to life. Until then, I'm busy arguing with an "AI Engineering Validation Platform" about whether my folder structure deserves an 87 or an 88.
-    
-Unlike my other Author Introductions (and yes, I genuinely wrote all of them, with only a little editorial help from entities that shall remain nameless), this one was actually brokered by GPT-5.5 and Claude Sonnet 5 using, well, exactly the logic this project runs on. If that sounds like a Catch-22, that's because it absolutely is.
-
-Ryan Valera is an Infrastructure and Security Engineer with a background in Linux platforms, automation, enterprise networking, and defensive engineering. As projects became larger and technical design reviews increasingly involved multiple AI models, manually bouncing architecture, documentation, and implementation ideas between them quickly became more tedious than useful. Eventually the obvious question became, "Why am I doing this by hand?" That question ultimately became IT Forge.
-
-IT Forge is an AI engineering validation platform that generates technical artifacts through a structured build, validate, revise, and converge workflow. Claude Haiku 4.5 currently serves as the Builder while GPT-4.1 mini occupies the Reviewer chair, iterating until both agree the artifact is ready for production or the configured round limit politely ends the debate.
-
-The reviewer lineup is intentionally modular. Gemini 3.1 Pro is already being considered for a future seat at the table because two opinions are useful and three create a proper architecture review committee. As for Grok, it was considered briefly, about as long as checking your work email on a Sunday before deciding that maybe tomorrow is fine.
-
-When he's not refereeing AI model disagreements, Ryan is usually building security laboratories, engineering cloud infrastructure, documenting platform architectures, or explaining why the configuration is almost always the real culprit.`;
+    const AIVP_AUTHOR_INTRO = `This is my AI engineering space. The first project is still being bootstrapped, so there's nothing to preview yet. It will hold AI tooling, multi-model validation and automation projects built around the email and infrastructure work I spend most of my time on. When the first project ships, its repository, documentation and preview land here. Check back soon.`;
 
 
     const PYTHON_AUTHOR_INTRO = `This is my Python engineering space. The first project is still on the whiteboard, so there's nothing to preview yet and no repository to link. It will hold general Python projects, starting with the email and infrastructure work I spend most of my time on. When the first project ships, its repository, documentation and preview land here. Check back soon.`;
@@ -177,7 +167,7 @@ The envelope on this card is concept art: a synthetic SMTP session and abbreviat
             authorIntro: PYTHON_AUTHOR_INTRO
         },
         aivp: {
-            title: 'AI ENGINEERING VALIDATION PLATFORM',
+            title: 'AI ENGINEERING',
             githubUrl: 'https://github.com/valeratech',
             githubLabel: 'VIEW GITHUB PROFILE',
             authorIntro: AIVP_AUTHOR_INTRO
@@ -876,109 +866,6 @@ The envelope on this card is concept art: a synthetic SMTP session and abbreviat
                                 </section>
                             </div>
                         </main>
-                    </div>
-                </div>
-            `
-        }
-    ];
-
-    // ── AI Engineering Validation Platform (IT Forge) scenes ──
-    // No live screenshot exists — this is a local desktop app, still
-    // pre-repo ("still bootstrapping this repository" per the author
-    // intro). Scenes mirror the app's REAL 3-tab structure (1 · Build,
-    // 2 · Review Loop, 3 · Final Artifact) and real specifics pulled
-    // from app.py/README (actual model strings, actual pricing, actual
-    // convergence logic) rather than generic filler — same "Placeholder"
-    // honesty as AWS, grounded in real engineering facts wherever the
-    // source code actually specifies them.
-    const AIVP_SCENE_INTERVAL_MS = 5200;
-
-    function renderAivpScene(scene, index) {
-        return '<article class="cf-engine-scene' + (index === 0 ? ' is-visible' : '') + '" data-motion="' + scene.motion + '">' +
-            '<div class="cf-engine-inner">' + scene.body + hudMarkup(scene.title, scene.hud) + '</div>' +
-            '</article>';
-    }
-
-    const AIVP_SCENES = [
-        {
-            title: '01 // BUILD',
-            motion: 'zoom-in',
-            hud: [['Status','Bootstrapping'], ['Builder','Claude Haiku 4.5'], ['Rounds','Max 3'], ['UI','Gradio Blocks']],
-            body: `
-                <div class="aiv-artboard">
-                    <div class="aiv-topbar"><div class="aiv-brand">IT FORGE</div><div class="aiv-tagline">Build &rarr; Validate &rarr; Converge</div></div>
-                    <div class="aiv-tabs">
-                        <div class="aiv-tab aiv-active">1 &middot; Build</div>
-                        <div class="aiv-tab">2 &middot; Review Loop</div>
-                        <div class="aiv-tab">3 &middot; Final Artifact</div>
-                    </div>
-                    <div class="aiv-body">
-                        <div class="aiv-row">
-                            <div class="aiv-field"><label>Artifact Type</label><div class="aiv-select">Infrastructure Config</div></div>
-                            <div class="aiv-field"><label>Validator Model (OpenAI)</label><div class="aiv-select">gpt-4.1-mini</div></div>
-                        </div>
-                        <div class="aiv-row">
-                            <div class="aiv-field aiv-narrow"><label>Max Rounds</label><div class="aiv-select">3</div></div>
-                            <div class="aiv-field"><label>Convergence Threshold (score &ge; N + APPROVE &rarr; lock)</label><div class="aiv-select">85</div></div>
-                        </div>
-                        <div class="aiv-field"><label>Task Description</label><div class="aiv-textarea">Generate a hardened Nginx reverse proxy config for a Gradio app behind TLS termination, with rate limiting and security headers.</div></div>
-                        <div class="aiv-btn-row">
-                            <div class="aiv-btn aiv-ghost">&#128161; Load Example for Selected Type</div>
-                            <div class="aiv-btn aiv-primary">&#9881;&#65039; Generate &amp; Converge</div>
-                        </div>
-                    </div>
-                </div>
-            `
-        },
-        {
-            title: '02 // REVIEW LOOP',
-            motion: 'zoom-in',
-            hud: [['Status','Iterating'], ['Validator','GPT-4.1-mini'], ['Gate','Score + Verdict'], ['Round','2 of 3']],
-            body: `
-                <div class="aiv-artboard">
-                    <div class="aiv-topbar"><div class="aiv-brand">IT FORGE</div><div class="aiv-tagline">Build &rarr; Validate &rarr; Converge</div></div>
-                    <div class="aiv-tabs">
-                        <div class="aiv-tab">1 &middot; Build</div>
-                        <div class="aiv-tab aiv-active">2 &middot; Review Loop</div>
-                        <div class="aiv-tab">3 &middot; Final Artifact</div>
-                    </div>
-                    <div class="aiv-body">
-                        <div class="aiv-round-card">
-                            <div class="aiv-round-head"><strong>Round 1</strong><span class="aiv-verdict aiv-revise">REVISE</span></div>
-                            <div class="aiv-json-row"><span class="aiv-key">score:</span><span class="aiv-val">72</span></div>
-                            <div class="aiv-json-row"><span class="aiv-key">required_changes:</span><span class="aiv-val">Add rate limiting zone; missing HSTS header</span></div>
-                        </div>
-                        <div class="aiv-round-card">
-                            <div class="aiv-round-head"><strong>Round 2</strong><span class="aiv-verdict aiv-pending">EVALUATING&hellip;</span></div>
-                            <div class="aiv-json-row"><span class="aiv-key">score:</span><span class="aiv-val">&mdash;</span></div>
-                            <div class="aiv-json-row"><span class="aiv-key">assumptions:</span><span class="aiv-val">TLS termination handled upstream</span></div>
-                            <div class="aiv-json-row"><span class="aiv-key">risks:</span><span class="aiv-val">Rate limit threshold not load-tested</span></div>
-                        </div>
-                        <div class="aiv-gate-note">Convergence requires <strong>score &ge; threshold AND verdict == APPROVE</strong> — score alone does not lock the artifact.</div>
-                    </div>
-                </div>
-            `
-        },
-        {
-            title: '03 // FINAL ARTIFACT',
-            motion: 'zoom-out',
-            hud: [['Status','Locked'], ['Verdict','APPROVE'], ['Exports','.txt + .json'], ['Cost','< $0.01']],
-            body: `
-                <div class="aiv-artboard">
-                    <div class="aiv-topbar"><div class="aiv-brand">IT FORGE</div><div class="aiv-tagline">Build &rarr; Validate &rarr; Converge</div></div>
-                    <div class="aiv-tabs">
-                        <div class="aiv-tab">1 &middot; Build</div>
-                        <div class="aiv-tab">2 &middot; Review Loop</div>
-                        <div class="aiv-tab aiv-active">3 &middot; Final Artifact</div>
-                    </div>
-                    <div class="aiv-body">
-                        <div class="aiv-lock-banner"><span class="aiv-verdict aiv-approve">APPROVE</span> Artifact locked after 3 rounds &middot; final score 91</div>
-                        <div class="aiv-final-card">nginx.conf &mdash; hardened reverse proxy, TLS termination assumed upstream, rate-limited, HSTS + security headers applied.</div>
-                        <div class="aiv-btn-row">
-                            <div class="aiv-btn aiv-ghost">&#11015;&#65039; Download Artifact (.txt)</div>
-                            <div class="aiv-btn aiv-ghost">&#11015;&#65039; Download Session Log (.json)</div>
-                        </div>
-                        <div class="aiv-cost-note">Typical run cost: &lt; $0.01 (3 rounds, default token caps, gpt-4.1-mini validator)</div>
                     </div>
                 </div>
             `
@@ -2162,10 +2049,6 @@ The envelope on this card is concept art: a synthetic SMTP session and abbreviat
 
     function initAwsPreview(previewBodyEl) {
         return createScenePreview(previewBodyEl, AWS_SCENES, renderAwsScene, AWS_SCENE_INTERVAL_MS);
-    }
-
-    function initAivpPreview(previewBodyEl) {
-        return createScenePreview(previewBodyEl, AIVP_SCENES, renderAivpScene, AIVP_SCENE_INTERVAL_MS);
     }
 
 
@@ -3390,8 +3273,6 @@ The envelope on this card is concept art: a synthetic SMTP session and abbreviat
             previewController = initOrthancPreview(previewBodyEl);
         } else if (slug === 'aws') {
             previewController = initAwsPreview(previewBodyEl);
-        } else if (slug === 'aivp') {
-            previewController = initAivpPreview(previewBodyEl);
         } else if (slug === 'cyber') {
             previewController = initCyberPreview(previewBodyEl);
         } else if (slug === 'pentest') {

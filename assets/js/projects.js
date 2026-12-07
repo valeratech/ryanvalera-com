@@ -476,11 +476,11 @@
             hideFastapiCTA();
         });
     }
-    /* ── AI Engineering Validation Platform card hover ── */
+    /* ── AI Engineering card hover ── */
     const aivpCard   = document.getElementById('card-aivp');
     const aivpDescEl = document.getElementById('aivp-desc');
     const aivpBtnEl  = document.getElementById('aivp-btn');
-    const AIVP_DESC_TEXT = 'Multi-model AI engineering platform that generates, validates, and iteratively refines technical artifacts — infrastructure code, documentation, and architecture — through structured Builder/Validator collaboration with transparent review scoring.';
+    const AIVP_DESC_TEXT = 'Multi-model AI engineering platform that generates, validates, and iteratively refines technical artifacts (infrastructure code, documentation, and architecture) through structured Builder/Validator collaboration with transparent review scoring. Currently in development, with the repository being bootstrapped and documentation to follow.';
     reserveDescription(aivpDescEl, AIVP_DESC_TEXT);
     let aivpDescTimer  = null;
     let aivpHoverDelay = null;
