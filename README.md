@@ -157,7 +157,7 @@ The Engineering Portal presents ten active projects plus two reserved slots, lai
 | 05 | Microsoft Sentinel & Defender XDR | Security operations | Defender for Endpoint, Defender XDR, Sentinel, Log Analytics, KQL | [defender-sentinel-soc-lab](https://github.com/valeratech/defender-sentinel-soc-lab) |
 | 06 | Penetration Testing | Offensive security | Reconnaissance, enumeration, exploitation, privilege escalation, MITRE ATT&CK | [penetration-testing-portfolio](https://github.com/valeratech/penetration-testing-portfolio) |
 | 07 | Python Engineering | Python engineering | Python; first project not yet chosen | hub not yet created |
-| 08 | AI Engineering | AI tooling | Gradio, Claude Haiku 4.5 (builder), GPT-4.1 mini (reviewer) | github.com/valeratech |
+| 08 | AI Engineering | AI engineering | First project not yet chosen | Repository not yet created |
 | 09 | AWS Reliability Layer | Cloud reliability | AWS Lambda, EventBridge, CloudWatch, SNS, S3, Budgets | github.com/valeratech |
 | 10 | Healthcare IT & Security | Healthcare IT and security (hub) | Orthanc PACS, DICOM, PostgreSQL, VMware lab; Mirth Connect and HL7 planned | [healthcare-imaging-lab](https://github.com/valeratech/healthcare-imaging-lab) |
 
