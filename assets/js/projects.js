@@ -271,7 +271,7 @@
     const awsDescEl = document.getElementById('aws-desc');
     const awsBtnEl  = document.getElementById('aws-btn');
     const CF_DESC_TEXT  = 'Cloudflare edge platform with global load balancing, DNS management, WAF, security rules, analytics, and operational notifications. Built to ensure high availability and performance for ryanvalera.com.';
-    const AWS_DESC_TEXT = 'Independent reliability layer for DNS, DNSSEC, and TLS certificate monitoring with tiered alerting, structured runbooks, and event-driven validation workflows on AWS serverless architecture.';
+    const AWS_DESC_TEXT = 'Cloud engineering space for multi-cloud infrastructure, automation and reliability projects. Great thoughts are being put through the assembly line at the moment.';
     reserveDescription(descEl, DESC_TEXT);
     reserveDescription(cfDescEl, CF_DESC_TEXT);
     reserveDescription(awsDescEl, AWS_DESC_TEXT);
@@ -380,7 +380,7 @@
             hideCfCTA();
         });
     }
-    /* ── AWS card hover ───────────────────────────── */
+    /* ── Cloud Engineering card hover ── */
     const awsCard = document.getElementById('card-aws');
     function streamAwsDesc() {
         if (!awsDescEl) return;

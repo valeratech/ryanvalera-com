@@ -166,7 +166,7 @@ Current runtime coverage:
 | Linux Infrastructure | `linux` | — | pending preview |
 | Penetration Testing | `pentest` | 12 | 6200ms |
 | AI Engineering | `aivp` | — | pending preview |
-| AWS Reliability Layer | `aws` | 3 | 5200ms |
+| Cloud Engineering | `aws` | — | pending preview |
 | Healthcare IT & Security | `healthcare` | 4 | 5200ms |
 | Python Engineering | `fastapi` | — | pending preview |
 | Email Authentication & Security | `email` | — | pending preview |
@@ -181,7 +181,7 @@ configuration and sanitized evidence ready to publish. See `docs/media-preview.m
 for the standard those previews followed.
 
 Scene artwork is native HTML and CSS, not raster images. Each project namespaces
-its artboard classes with its own prefix (`cf-`, `or-`, `aws-`, `cyi-`,
+its artboard classes with its own prefix (`cf-`, `or-`, `cyi-`,
 `sen-`, `pte-`) so compositions cannot collide; the engine shell itself stays
 shared and unprefixed by design.
 

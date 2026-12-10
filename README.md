@@ -89,7 +89,7 @@ ryanvalera-com/
 │       ├── penetration-testing-background.webp               ← Penetration Testing card artwork
 │       ├── ai-engineering-background.webp                    ← AI Engineering card artwork
 │       ├── python-engineering-background.webp                ← Python Engineering card artwork
-│       ├── aws-reliability-layer-background.webp             ← AWS project card artwork
+│       ├── cloud-engineering-background.webp                 ← Cloud Engineering card artwork
 │       ├── healthcare-it-security-background.webp            ← Healthcare IT & Security card artwork
 │       ├── email-authentication-security-background.webp     ← Email Authentication & Security card artwork
 │       ├── favicon-16.png                                    ← Browser tab icon (16px, transparent)
@@ -158,7 +158,7 @@ The Engineering Portal presents ten active projects plus two reserved slots, lai
 | 06 | Penetration Testing | Offensive security | Reconnaissance, enumeration, exploitation, privilege escalation, MITRE ATT&CK | [penetration-testing-portfolio](https://github.com/valeratech/penetration-testing-portfolio) |
 | 07 | Python Engineering | Python engineering | Python; first project not yet chosen | hub not yet created |
 | 08 | AI Engineering | AI engineering | First project not yet chosen | Repository not yet created |
-| 09 | AWS Reliability Layer | Cloud reliability | AWS Lambda, EventBridge, CloudWatch, SNS, S3, Budgets | github.com/valeratech |
+| 09 | Cloud Engineering | Cloud engineering (hub) | First project not yet chosen | Repository not yet created |
 | 10 | Healthcare IT & Security | Healthcare IT and security (hub) | Orthanc PACS, DICOM, PostgreSQL, VMware lab; Mirth Connect and HL7 planned | [healthcare-imaging-lab](https://github.com/valeratech/healthcare-imaging-lab) |
 
 Linux Infrastructure is an index repository rather than a single build: it holds the

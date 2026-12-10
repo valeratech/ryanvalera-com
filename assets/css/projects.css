@@ -425,9 +425,9 @@ body::before {
     background-image: url('../../assets/images/penetration-testing-background.webp?v=1.4.0');
     background-position: center;
 }
-/* AWS card artwork */
+/* Cloud Engineering card artwork */
 .card-visual--aws {
-    background-image: url('../../assets/images/aws-reliability-layer-background.webp?v=1.4.0');
+    background-image: url('../../assets/images/cloud-engineering-background.webp?v=1.0.0');
 }
 /* Python Engineering card artwork (class name kept, see projects.html) */
 .card-visual--fastapi {

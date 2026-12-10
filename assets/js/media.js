@@ -44,17 +44,7 @@ Worklists and Mirth Connect are still planned, not built, and so are security ha
 
 To conclude, I hope it saves another engineer hours of digging through the standard, minimizes configuration troubleshooting, and ultimately convinces you that DICOM is an incredibly fascinating engineering achievement.`;
 
-    const AWS_AUTHOR_INTRO = `What could be more important than having your application monitor itself? Having someone else monitor it.
-
-That's exactly what this project is about. While the production platform already provides excellent monitoring and alerting capabilities, this AWS serverless environment serves as an independent reliability layer for ryanvalera.com, continuously validating DNS, DNSSEC, TLS certificates, deployments, and overall site health from the outside looking in. Yes... my own website gets audited too. Trust... but verify.
-
-Building this project has also been a great excuse to spend more time with AWS's serverless ecosystem. By combining Lambda, EventBridge, CloudWatch, SNS, S3, IAM, and AWS Budgets, the goal is to create a lightweight operational platform that focuses on observability, automation, and reliability without becoming an operational burden itself.
-
-Moving on to the objective of this engineering space, this project is focused on building an independent operational layer around a live production platform. That includes scheduled health checks, deployment validation, structured alerting, incident documentation, historical event tracking, and cloud cost governance. The production website continues to do what it does best, while AWS quietly stands off to the side asking, "Can you hear me now?"
-
-One of the primary design goals from the beginning was keeping operational costs almost invisible. Everything is built around managed serverless services, event-driven execution, and least-privilege access, allowing the platform to remain inexpensive while still demonstrating modern reliability engineering practices. It's proof that useful operational tooling doesn't require a fleet of EC2 instances or a surprise bill at the end of the month.
-
-Like the rest of my projects, this environment will continue to evolve as additional automation, monitoring scenarios, and operational workflows are added. Every decision, runbook, and architectural change will be documented along the way because good engineering is only half the job. Being able to explain, reproduce, and improve it is the other half.`;
+    const AWS_AUTHOR_INTRO = `Cloud engineering space covering the "Big 3" (AWS, Azure and Google Cloud), with projects related to my production experience still to come. Until then, this space will hover in the clouds.`;
 
     const AIVP_AUTHOR_INTRO = `This is my AI engineering space. The first project is still being bootstrapped, so there's nothing to preview yet. It will hold AI tooling, multi-model validation and automation projects built around the email and infrastructure work I spend most of my time on. When the first project ships, its repository, documentation and preview land here. Check back soon.`;
 
@@ -155,7 +145,7 @@ The envelope on this card is concept art: a synthetic SMTP session and abbreviat
             authorIntro: EMAIL_AUTHOR_INTRO
         },
         aws: {
-            title: 'AWS RELIABILITY LAYER',
+            title: 'CLOUD ENGINEERING',
             githubUrl: 'https://github.com/valeratech',
             githubLabel: 'VIEW GITHUB PROFILE',
             authorIntro: AWS_AUTHOR_INTRO
@@ -631,7 +621,7 @@ The envelope on this card is concept art: a synthetic SMTP session and abbreviat
                                 <article class="cf-project-card"><span class="cf-card-no">06</span><div><div class="cf-card-title">Penetration Testing</div></div></article>
                                 <article class="cf-project-card"><span class="cf-card-no">07</span><div><div class="cf-card-title">File Triage Orchestration API</div></div></article>
                                 <article class="cf-project-card"><span class="cf-card-no">08</span><div><div class="cf-card-title">AI Engineering Validation Platform</div></div></article>
-                                <article class="cf-project-card"><span class="cf-card-no">09</span><div><div class="cf-card-title">AWS Reliability Layer</div></div></article>
+                                <article class="cf-project-card"><span class="cf-card-no">09</span><div><div class="cf-card-title">Cloud Engineering</div></div></article>
                                 <article class="cf-project-card"><span class="cf-card-no">10</span><div><div class="cf-card-title">Healthcare IT &amp; Security</div></div></article>
                                 <article class="cf-pending">Pending initialization<br>// Project slot reserved</article>
                                 <article class="cf-pending">Pending initialization<br>// Project slot reserved</article>
@@ -698,176 +688,6 @@ The envelope on this card is concept art: a synthetic SMTP session and abbreviat
             hud: [['Endpoint','/system'],['Status','Available'],['Backend','PostgreSQL'],['Data','No PHI']],
             body: `
 <div class="or-api-art"><div class="or-browser-bar"><div>← → ↻</div><div class="or-address">🛡 http://orthanc-primary:8042/system</div><div class="or-zoom">90% ☆ ☰</div></div><div class="or-tabs"><div class="or-tab or-active">JSON</div><div>Raw Data</div><div>Headers</div></div><div class="or-tools">Save&nbsp;&nbsp; Copy&nbsp;&nbsp; Collapse All&nbsp;&nbsp; Expand All&nbsp;&nbsp; ◇ Filter JSON</div><section class="or-json-view"><div class="or-row"><span class="or-key">ApiVersion:</span><span class="or-value or-green">22</span></div><div class="or-row"><span class="or-key">CheckRevisions:</span><span class="or-value or-green">false</span></div><div class="or-row"><span class="or-key">DatabaseBackendPlugin:</span><span class="or-value or-pink">"/usr/lib/orthanc/libOrthancPostgreSQLIndex.so.5.0"</span></div><div class="or-row"><span class="or-key">DatabaseServerIdentifier:</span><span class="or-value or-gray"><span class="or-redact">REDACTED</span></span></div><div class="or-row"><span class="or-key">DatabaseVersion:</span><span class="or-value or-green">6</span></div><div class="or-row"><span class="or-key">DicomAet:</span><span class="or-value or-pink">"ORTHANC-PRIMARY"</span></div><div class="or-row"><span class="or-key">DicomPort:</span><span class="or-value or-green">4242</span></div><div class="or-row"><span class="or-key">HasLabels:</span><span class="or-value or-green">true</span></div><div class="or-row"><span class="or-key">HttpPort:</span><span class="or-value or-green">8042</span></div><div class="or-row"><span class="or-key">IngestTranscoding:</span><span class="or-value or-pink">""</span></div><div class="or-row"><span class="or-key">IsHttpServerSecure:</span><span class="or-value or-green">true</span></div><div class="or-row"><span class="or-key">MainDicomTags:</span><span></span></div><div class="or-nested"><div class="or-row"><span class="or-key">Instance:</span><span class="or-value or-pink">"0008,0012;0008,0013;0008,0018;0020,0012..."</span></div><div class="or-row"><span class="or-key">Patient:</span><span class="or-value or-pink">"0010,0010;0010,0020;0010,0030;0010,0040"</span></div><div class="or-row"><span class="or-key">Series:</span><span class="or-value or-pink">"0008,0021;0008,0031;0008,0060;0020,000e..."</span></div><div class="or-row"><span class="or-key">Study:</span><span class="or-value or-pink">"0008,0020;0008,0030;0008,0050;0008,1030..."</span></div></div><div class="or-row"><span class="or-key">MaximumStorageMode:</span><span class="or-value or-pink">"Recycle"</span></div><div class="or-row"><span class="or-key">Name:</span><span class="or-value or-pink">"ORTHANC-PRIMARY"</span></div><div class="or-row"><span class="or-key">OverwriteInstances:</span><span class="or-value or-green">false</span></div><div class="or-row"><span class="or-key">PluginsEnabled:</span><span class="or-value or-green">true</span></div><div class="or-row or-highlight"><span class="or-key">StorageCompression:</span><span class="or-value or-green">false</span></div><div class="or-row"><span class="or-key">UserMetadata:</span><span class="or-value or-gray">{}</span></div><div class="or-row"><span class="or-key">Version:</span><span class="or-value or-pink">"1.12.2"</span></div></section><aside class="or-summary"><div class="or-summary-head">REST API /system</div><div class="or-summary-grid"><div class="or-summary-cell"><span>Node</span><strong>ORTHANC-PRIMARY</strong></div><div class="or-summary-cell"><span>Version</span><strong>1.12.2</strong></div><div class="or-summary-cell"><span>DICOM</span><strong>4242</strong></div><div class="or-summary-cell"><span>REST</span><strong>8042</strong></div><div class="or-summary-cell"><span>Database</span><strong>PostgreSQL</strong></div><div class="or-summary-cell"><span>Identifier</span><strong>Redacted</strong></div></div></aside></div>
-            `
-        }
-    ];
-
-    // ── AWS Reliability Layer scenes ──────────────────────
-    // Placeholder architecture preview: this project is earlier-stage than
-    // Cloudflare/Orthanc, so the content itself is honestly framed as
-    // "Placeholder"/"Planned" rather than fabricating real production
-    // data that doesn't exist yet — that's authentic to where the project
-    // actually stands, not a content gap to paper over.
-    const AWS_SCENE_INTERVAL_MS = 5200;
-
-    function renderAwsScene(scene, index) {
-        return '<article class="cf-engine-scene' + (index === 0 ? ' is-visible' : '') + '" data-motion="' + scene.motion + '">' +
-            '<div class="cf-engine-inner">' + scene.body + hudMarkup(scene.title, scene.hud) + '</div>' +
-            '</article>';
-    }
-
-    const AWS_SCENES = [
-        {
-            title: '01 // RELIABILITY LAYER',
-            motion: 'zoom-in',
-            hud: [['Status','Planned'], ['Runtime','Serverless'], ['Checks','External'], ['Target','ryanvalera.com']],
-            body: `
-                <div class="aws-artboard">
-                    <div class="aws-topbar">
-                        <div class="aws-brand"><span>aws</span><span class="aws-smile">&#8994;</span><span>Reliability Layer</span></div>
-                        <div class="aws-region">us-west-2 &middot; placeholder architecture</div>
-                    </div>
-                    <div class="aws-layout">
-                        <aside class="aws-sidebar">
-                            <div class="aws-side-title">Services</div>
-                            <div class="aws-side-item aws-active">Reliability Overview</div>
-                            <div class="aws-side-item">Lambda</div>
-                            <div class="aws-side-item">EventBridge</div>
-                            <div class="aws-side-item">CloudWatch</div>
-                            <div class="aws-side-item">SNS</div>
-                            <div class="aws-side-item">S3</div>
-                            <div class="aws-side-item">Budgets</div>
-                        </aside>
-                        <main class="aws-main">
-                            <div class="aws-title-row">
-                                <div>
-                                    <div class="aws-eyebrow">Independent validation for ryanvalera.com</div>
-                                    <h1 class="aws-title">Reliability Overview</h1>
-                                    <p class="aws-sub">Serverless health checks validate DNS, TLS, deployments, and site availability from outside the production platform.</p>
-                                </div>
-                                <div class="aws-status-pill"><span class="aws-status-dot"></span> Placeholder</div>
-                            </div>
-                            <div class="aws-cards">
-                                <div class="aws-card"><span>DNS</span><strong>Planned</strong></div>
-                                <div class="aws-card"><span>TLS</span><strong>Planned</strong></div>
-                                <div class="aws-card"><span>Health Checks</span><strong>Scheduled</strong></div>
-                                <div class="aws-card"><span>Alerts</span><strong>SNS</strong></div>
-                            </div>
-                            <section class="aws-arch">
-                                <div class="aws-arch-title">Event-driven validation workflow</div>
-                                <div class="aws-flow">
-                                    <div class="aws-service"><div class="aws-service-icon">EB</div><strong>EventBridge</strong><span>scheduled trigger</span></div>
-                                    <div class="aws-arrow">&rarr;</div>
-                                    <div class="aws-service"><div class="aws-service-icon">&lambda;</div><strong>Lambda</strong><span>external health check</span></div>
-                                    <div class="aws-arrow">&rarr;</div>
-                                    <div class="aws-service"><div class="aws-service-icon">CW</div><strong>CloudWatch</strong><span>metrics + alarms</span></div>
-                                    <div class="aws-arrow">&rarr;</div>
-                                    <div class="aws-service"><div class="aws-service-icon">SNS</div><strong>Notification</strong><span>alert delivery</span></div>
-                                </div>
-                            </section>
-                        </main>
-                    </div>
-                </div>
-            `
-        },
-        {
-            title: '02 // COST GOVERNANCE',
-            motion: 'zoom-in',
-            hud: [['Status','Guarded'], ['Compute','Lambda'], ['Budget','$0\u20133'], ['Logs','Short TTL']],
-            body: `
-                <div class="aws-artboard">
-                    <div class="aws-topbar">
-                        <div class="aws-brand"><span>aws</span><span class="aws-smile">&#8994;</span><span>Cost Governance</span></div>
-                        <div class="aws-region">budgets &middot; logs &middot; retention</div>
-                    </div>
-                    <div class="aws-layout">
-                        <aside class="aws-sidebar">
-                            <div class="aws-side-title">Operations</div>
-                            <div class="aws-side-item">Health Checks</div>
-                            <div class="aws-side-item aws-active">Cost Governance</div>
-                            <div class="aws-side-item">Log Retention</div>
-                            <div class="aws-side-item">IAM Guardrails</div>
-                        </aside>
-                        <main class="aws-main">
-                            <div class="aws-title-row">
-                                <div>
-                                    <div class="aws-eyebrow">Low-cost operations design</div>
-                                    <h1 class="aws-title">Budget Guardrails</h1>
-                                    <p class="aws-sub">Event-driven execution, minimal storage, short log retention, and billing visibility keep the reliability layer intentionally small.</p>
-                                </div>
-                                <div class="aws-status-pill"><span class="aws-status-dot"></span> Cost Controlled</div>
-                            </div>
-                            <div class="aws-cost-grid">
-                                <section class="aws-table">
-                                    <div class="aws-table-head"><div>Service</div><div>Strategy</div><div>Status</div></div>
-                                    <div class="aws-table-row"><div>AWS Lambda</div><div>short runtime</div><div class="aws-ok">Free tier</div></div>
-                                    <div class="aws-table-row"><div>EventBridge</div><div>scheduled only</div><div class="aws-ok">Minimal</div></div>
-                                    <div class="aws-table-row"><div>CloudWatch</div><div>short retention</div><div class="aws-warn">Watch logs</div></div>
-                                    <div class="aws-table-row"><div>S3</div><div>small artifacts</div><div class="aws-ok">Minimal</div></div>
-                                    <div class="aws-table-row"><div>AWS Budgets</div><div>alert threshold</div><div class="aws-ok">Enabled</div></div>
-                                </section>
-                                <aside class="aws-budget-card">
-                                    <div class="aws-summary-head">Monthly Estimate</div>
-                                    <div class="aws-budget-ring"><div class="aws-budget-inner"><strong>$0&ndash;3</strong><span>expected</span></div></div>
-                                    <p class="aws-sub">Useful operational tooling does not require a fleet of EC2 instances or a surprise bill.</p>
-                                </aside>
-                            </div>
-                        </main>
-                    </div>
-                </div>
-            `
-        },
-        {
-            title: '03 // INCIDENT FLOW',
-            motion: 'zoom-out',
-            hud: [['Status','Documented'], ['Alerts','SNS'], ['Evidence','S3'], ['Response','Runbook']],
-            body: `
-                <div class="aws-artboard">
-                    <div class="aws-topbar">
-                        <div class="aws-brand"><span>aws</span><span class="aws-smile">&#8994;</span><span>Incident Operations</span></div>
-                        <div class="aws-region">runbooks &middot; evidence &middot; notifications</div>
-                    </div>
-                    <div class="aws-layout">
-                        <aside class="aws-sidebar">
-                            <div class="aws-side-title">Incident Flow</div>
-                            <div class="aws-side-item">Detection</div>
-                            <div class="aws-side-item">Alerting</div>
-                            <div class="aws-side-item aws-active">Runbooks</div>
-                            <div class="aws-side-item">Evidence Archive</div>
-                        </aside>
-                        <main class="aws-main">
-                            <div class="aws-title-row">
-                                <div>
-                                    <div class="aws-eyebrow">Placeholder operational workflow</div>
-                                    <h1 class="aws-title">Alert to Runbook</h1>
-                                    <p class="aws-sub">Failures generate structured alerts, incident records, and documentation-driven response workflows.</p>
-                                </div>
-                                <div class="aws-status-pill"><span class="aws-status-dot"></span> Documented</div>
-                            </div>
-                            <div class="aws-incident-panel">
-                                <section class="aws-log-panel">
-                                    <div class="aws-panel-head">Event Timeline</div>
-                                    <div class="aws-log-body">
-                                        <div class="aws-log-line"><span class="aws-time">00:00</span><span>EventBridge starts validation</span></div>
-                                        <div class="aws-log-line"><span class="aws-time">00:02</span><span>Lambda checks ryanvalera.com</span></div>
-                                        <div class="aws-log-line"><span class="aws-time">00:04</span><span>CloudWatch records status</span></div>
-                                        <div class="aws-log-line"><span class="aws-time">00:05</span><span>SNS notification prepared</span></div>
-                                        <div class="aws-log-line"><span class="aws-time">00:06</span><span>S3 incident artifact archived</span></div>
-                                    </div>
-                                </section>
-                                <section class="aws-runbook-panel">
-                                    <div class="aws-panel-head">Runbook Checklist</div>
-                                    <div class="aws-runbook-body">
-                                        <div class="aws-step"><span class="aws-num">1</span><div><strong>Confirm external failure</strong><br><small>Validate from outside production platform</small></div><span class="aws-ok">Ready</span></div>
-                                        <div class="aws-step"><span class="aws-num">2</span><div><strong>Review Cloudflare state</strong><br><small>DNS, TLS, cache, load balancer</small></div><span class="aws-ok">Ready</span></div>
-                                        <div class="aws-step"><span class="aws-num">3</span><div><strong>Archive incident evidence</strong><br><small>Logs, timestamps, response data</small></div><span class="aws-ok">Ready</span></div>
-                                        <div class="aws-step"><span class="aws-num">4</span><div><strong>Document recovery</strong><br><small>Record timeline and resolution</small></div><span class="aws-ok">Ready</span></div>
-                                    </div>
-                                </section>
-                            </div>
-                        </main>
-                    </div>
-                </div>
             `
         }
     ];
@@ -2045,10 +1865,6 @@ The envelope on this card is concept art: a synthetic SMTP session and abbreviat
 
     function initOrthancPreview(previewBodyEl) {
         return createScenePreview(previewBodyEl, ORTHANC_SCENES, renderOrthancScene, ORTHANC_SCENE_INTERVAL_MS);
-    }
-
-    function initAwsPreview(previewBodyEl) {
-        return createScenePreview(previewBodyEl, AWS_SCENES, renderAwsScene, AWS_SCENE_INTERVAL_MS);
     }
 
 
@@ -3271,8 +3087,6 @@ The envelope on this card is concept art: a synthetic SMTP session and abbreviat
             previewController = initSentinelPreview(previewBodyEl);
         } else if (slug === 'healthcare') {
             previewController = initOrthancPreview(previewBodyEl);
-        } else if (slug === 'aws') {
-            previewController = initAwsPreview(previewBodyEl);
         } else if (slug === 'cyber') {
             previewController = initCyberPreview(previewBodyEl);
         } else if (slug === 'pentest') {

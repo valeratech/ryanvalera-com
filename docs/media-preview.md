@@ -108,9 +108,8 @@ runtime survives; the content does not.
 
 **Why the markers sit in the chrome.** A convincing configuration file reads as
 evidence whether or not it is. Prose disclaimers are skipped; a badge in the window bar
-is not. This mirrors the posture the `aws` runtime already takes with its
-`placeholder architecture` label, and it is the same discipline the site applies to
-itself — a claim that has not been verified must not be presented as though it has.
+is not. It is the same discipline the site applies to itself — a claim that has not
+been verified must not be presented as though it has.
 
 ## Presentation Fidelity
 
