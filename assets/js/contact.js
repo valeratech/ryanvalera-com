@@ -18,7 +18,7 @@
     const TITLE_TEXT = 'CONTACT MODULE';
     const SUB_TEXT   = 'Professional inquiries and engineering discussions';
     const NAME_TEXT  = 'RYAN VALERA';
-    const ROLE_TEXT  = 'Security Operations & Infrastructure Engineer';
+    const ROLE_TEXT  = 'Email Authentication & Infrastructure Engineer';
 
     /* ── Streaming ──────────────────────────────────── */
     function streamText(el, text, charDelay, onComplete) {
