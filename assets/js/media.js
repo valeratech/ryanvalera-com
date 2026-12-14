@@ -46,7 +46,7 @@ To conclude, I hope it saves another engineer hours of digging through the stand
 
     const AWS_AUTHOR_INTRO = `Cloud engineering space covering the "Big 3" (AWS, Azure and Google Cloud), with projects related to my production experience still to come. Until then, this space will hover in the clouds.`;
 
-    const AIVP_AUTHOR_INTRO = `This is my AI engineering space. The first project is still being bootstrapped, so there's nothing to preview yet. It will hold AI tooling, multi-model validation and automation projects built around the email and infrastructure work I spend most of my time on. When the first project ships, its repository, documentation and preview land here. Check back soon.`;
+    const AIVP_AUTHOR_INTRO = `This is my AI engineering space. No projects have been chosen yet, so there's nothing to preview and no repository to link. It will hold AI tooling and automation projects built around the email and infrastructure work I spend most of my time on. As projects ship, their repositories, documentation and previews land here. Check back soon.`;
 
 
     const PYTHON_AUTHOR_INTRO = `This is my Python engineering space. The first project is still on the whiteboard, so there's nothing to preview yet and no repository to link. It will hold general Python projects, starting with the email and infrastructure work I spend most of my time on. When the first project ships, its repository, documentation and preview land here. Check back soon.`;
