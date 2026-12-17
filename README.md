@@ -1,6 +1,6 @@
 # ryanvalera-com
 
-Personal portfolio platform for Ryan Valera — Cybersecurity & Infrastructure Engineer.
+Personal portfolio platform for Ryan Valera — Email Authentication & Infrastructure Engineer.
 
 > **A note from the author**
 >
@@ -20,7 +20,7 @@ Personal portfolio platform for Ryan Valera — Cybersecurity & Infrastructure E
 This repository serves two distinct purposes:
 
 **1. The portfolio platform itself**
-A five-page engineering platform presenting Ryan Valera's work across cybersecurity operations, cloud and network infrastructure, and platform engineering. The focus is security operations and defensive engineering — SOC tooling, detection engineering, and DFIR investigation — built on a foundation of infrastructure engineering: Linux administration, DNS and email security, networking, and Cloudflare platform operations. Healthcare imaging IT (DICOM, PACS, interoperability) appears as one infrastructure domain among these, not the headline.
+A five-page engineering platform presenting Ryan Valera's work as an email authentication and infrastructure engineer. The focus is SPF, DKIM, DMARC and MTA-STS, authoritative DNS and DNSSEC, Linux administration, infrastructure automation, and edge protection and performance. Security operations, investigation and healthcare IT projects appear as labs and documentation, not the headline.
 
 **2. A Cloudflare platform engineering demonstration**
 The infrastructure supporting the site demonstrates real-world Cloudflare platform engineering: DNS, SSL/TLS, CDN edge caching, WAF, bot protection, rate limiting, Load Balancing with multi-origin failover, Transform Rules, cache governance, Bulk Redirects, and operational documentation. The site is the payload. The infrastructure is the project.
